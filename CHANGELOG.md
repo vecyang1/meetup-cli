@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2026-12-04] - 2026-12-04
+
+### Maintenance
+- Auto-sanitize privacy files and local paths (`9933d7a`)
+- Auto-sanitize privacy files and local paths (`37865bd`)
+- Update keywords and preset comment to global mobility (`825eaaa`)
+
 ## [2026-10-04] - 2026-10-04
 
 ### Documentation
